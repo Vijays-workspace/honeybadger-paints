@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="HoneyBadger Paints - Premium eco-friendly paints for your home. Explore our vibrant color catalog and transform your space with quality paint solutions.">
+    <meta name="keywords"
+        content="paint, colors, home decor, eco-friendly paint, Indian paint company, wall paint, interior paint">
+    <title>HoneyBadger Paints - Colour Your World | Premium Paint Company India</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png"
+                    alt="HoneyBadger Logo">
+                <span>HoneyBadger</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#catalog">Paint Catalog</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="images/hero-background.png"
+                alt="Paint Splash">
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-tagline">HoneyBadger Paints – Colour Your World</h1>
+            <p class="hero-subtitle">
+                Transform your space with India's finest eco-friendly paints.
+                Vibrant colors, premium quality, and sustainable innovation.
+            </p>
+            <div class="hero-cta">
+                <a href="#catalog" class="btn btn-primary">Explore Colors</a>
+                <a href="#contact" class="btn btn-outline">Get a Quote</a>
+            </div>
+        </div>
+
+        <!-- Paint Stroke Overlay - Revealing Effect -->
+        <div class="paint-stroke-overlay"></div>
+
+        <!-- Mascot Character -->
+        <div class="hero-mascot">
+            <img src="images/mascot.png" alt="HoneyBadger Professional Painter">
+        </div>
+
+        <!-- Animated Paint Drops -->
+        <div class="paint-drops">
+            <div class="paint-drop"></div>
+            <div class="paint-drop"></div>
+            <div class="paint-drop"></div>
+            <div class="paint-drop"></div>
+            <div class="paint-drop"></div>
+        </div>
+    </section>
+
+    <!-- Paint Catalog Section -->
+    <section id="catalog">
+        <div class="section-header">
+            <h2 class="section-title">Our Paint Catalog</h2>
+            <p class="section-subtitle">
+                Discover our extensive collection of premium paints.
+                Filter by color family to find your perfect shade.
+            </p>
+        </div>
+
+        <!-- Catalog Filters -->
+        <div class="catalog-filters">
+            <button class="filter-btn active" data-filter="all">All Colors</button>
+            <button class="filter-btn" data-filter="reds">Reds</button>
+            <button class="filter-btn" data-filter="blues">Blues</button>
+            <button class="filter-btn" data-filter="greens">Greens</button>
+            <button class="filter-btn" data-filter="neutrals">Neutrals</button>
+        </div>
+
+        <!-- Catalog Grid -->
+        <div class="catalog-grid" id="catalogGrid">
+            <!-- Reds Collection -->
+            <div class="catalog-item" data-category="reds">
+                <div class="catalog-item-image">
+                    <img src="images/paint-red-1.png"
+                        alt="Red Paint Collection">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Crimson Passion</h3>
+                    <p class="catalog-item-code">Code: HB-RED-001</p>
+                    <span class="catalog-item-family">Reds Family</span>
+                </div>
+            </div>
+
+            <div class="catalog-item" data-category="reds">
+                <div class="catalog-item-image">
+                    <img src="images/paint-red-2.png"
+                        alt="Red Wall Paint">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Sunset Orange</h3>
+                    <p class="catalog-item-code">Code: HB-RED-002</p>
+                    <span class="catalog-item-family">Reds Family</span>
+                </div>
+            </div>
+
+            <!-- Blues Collection -->
+            <div class="catalog-item" data-category="blues">
+                <div class="catalog-item-image">
+                    <img src="images/paint-blue-1.png"
+                        alt="Blue Paint Collection">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Ocean Breeze</h3>
+                    <p class="catalog-item-code">Code: HB-BLUE-001</p>
+                    <span class="catalog-item-family">Blues Family</span>
+                </div>
+            </div>
+
+            <div class="catalog-item" data-category="blues">
+                <div class="catalog-item-image">
+                    <img src="images/paint-blue-2.png"
+                        alt="Blue Bedroom">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Sky Serenity</h3>
+                    <p class="catalog-item-code">Code: HB-BLUE-002</p>
+                    <span class="catalog-item-family">Blues Family</span>
+                </div>
+            </div>
+
+            <!-- Greens Collection -->
+            <div class="catalog-item" data-category="greens">
+                <div class="catalog-item-image">
+                    <img src="images/paint-green-1.png"
+                        alt="Green Paint Collection">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Forest Harmony</h3>
+                    <p class="catalog-item-code">Code: HB-GREEN-001</p>
+                    <span class="catalog-item-family">Greens Family</span>
+                </div>
+            </div>
+
+            <div class="catalog-item" data-category="greens">
+                <div class="catalog-item-image">
+                    <img src="images/paint-green-2.png"
+                        alt="Green Living Room">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Sage Tranquility</h3>
+                    <p class="catalog-item-code">Code: HB-GREEN-002</p>
+                    <span class="catalog-item-family">Greens Family</span>
+                </div>
+            </div>
+
+            <!-- Neutrals Collection -->
+            <div class="catalog-item" data-category="neutrals">
+                <div class="catalog-item-image">
+                    <img src="images/paint-neutral-1.png"
+                        alt="Neutral Paint Collection">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Classic Elegance</h3>
+                    <p class="catalog-item-code">Code: HB-NEUTRAL-001</p>
+                    <span class="catalog-item-family">Neutrals Family</span>
+                </div>
+            </div>
+
+            <div class="catalog-item" data-category="neutrals">
+                <div class="catalog-item-image">
+                    <img src="images/paint-neutral-2.png"
+                        alt="Paint Cans">
+                </div>
+                <div class="catalog-item-content">
+                    <h3 class="catalog-item-title">Warm Beige</h3>
+                    <p class="catalog-item-code">Code: HB-NEUTRAL-002</p>
+                    <span class="catalog-item-family">Neutrals Family</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room Preview Section -->
+        <div class="room-preview">
+            <div class="section-header">
+                <h2 class="section-title">Visualize Your Space</h2>
+                <p class="section-subtitle">
+                    See how our paints transform real rooms across your entire home.
+                    Get inspired for every space - from kitchen to bedroom, living room to office.
+                </p>
+            </div>
+
+            <div class="room-preview-grid">
+                <div class="room-preview-item">
+                    <img src="images/paint-green-2.png"
+                        alt="Living Room Preview">
+                    <div class="room-preview-overlay">
+                        <h3>Modern Living Room</h3>
+                        <p>Sage Tranquility - HB-GREEN-002</p>
+                    </div>
+                </div>
+
+                <div class="room-preview-item">
+                    <img src="images/paint-blue-2.png"
+                        alt="Bedroom Preview">
+                    <div class="room-preview-overlay">
+                        <h3>Cozy Bedroom</h3>
+                        <p>Sky Serenity - HB-BLUE-002</p>
+                    </div>
+                </div>
+
+                <div class="room-preview-item">
+                    <img src="images/room-kitchen.png"
+                        alt="Kitchen Preview">
+                    <div class="room-preview-overlay">
+                        <h3>Modern Kitchen</h3>
+                        <p>Sunny Delight - HB-YELLOW-001</p>
+                    </div>
+                </div>
+
+                <div class="room-preview-item">
+                    <img src="images/room-dining.png"
+                        alt="Dining Room Preview">
+                    <div class="room-preview-overlay">
+                        <h3>Elegant Dining Room</h3>
+                        <p>Burgundy Elegance - HB-RED-003</p>
+                    </div>
+                </div>
+
+                <div class="room-preview-item">
+                    <img src="C:/Users/Vijay/.gemini/antigravity/brain/7c11d70d-b082-45a2-ae89-e82935b4f22d/room_office_professional_1767345729378.png"
+                        alt="Home Office Preview">
+                    <div class="room-preview-overlay">
+                        <h3>Professional Home Office</h3>
+                        <p>Deep Navy - HB-BLUE-003</p>
+                    </div>
+                </div>
+
+                <div class="room-preview-item">
+                    <img src="C:/Users/Vijay/.gemini/antigravity/brain/7c11d70d-b082-45a2-ae89-e82935b4f22d/room_kids_playful_1767345744766.png"
+                        alt="Kids Room Preview">
+                    <div class="room-preview-overlay">
+                        <h3>Playful Kids Room</h3>
+                        <p>Vibrant Turquoise - HB-BLUE-004</p>
+                    </div>
+                </div>
+
+                <div class="room-preview-item">
+                    <img src="C:/Users/Vijay/.gemini/antigravity/brain/7c11d70d-b082-45a2-ae89-e82935b4f22d/room_hall_spacious_1767345760721.png"
+                        alt="Hall Preview">
+                    <div class="room-preview-overlay">
+                        <h3>Spacious Entrance Hall</h3>
+                        <p>Warm Beige - HB-NEUTRAL-003</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about">
+        <div class="section-header">
+            <h2 class="section-title">About HoneyBadger Paints</h2>
+            <p class="section-subtitle">
+                India's trusted name in premium, eco-friendly paints since our inception.
+                Quality, innovation, and sustainability are at the heart of everything we do.
+            </p>
+        </div>
+
+        <div class="about">
+            <div class="about-content">
+                <div class="about-feature">
+                    <div class="about-icon">🏆</div>
+                    <h3>Rich Heritage</h3>
+                    <p>
+                        Decades of excellence in the Indian paint industry.
+                        Trusted by millions of homeowners and professionals across the nation.
+                    </p>
+                </div>
+
+                <div class="about-feature">
+                    <div class="about-icon">🌿</div>
+                    <h3>Eco-Friendly Innovation</h3>
+                    <p>
+                        Our paints are formulated with low-VOC technology, ensuring a safer
+                        environment for your family and the planet.
+                    </p>
+                </div>
+
+                <div class="about-feature">
+                    <div class="about-icon">🎨</div>
+                    <h3>Vibrant Color Range</h3>
+                    <p>
+                        Over 1000+ premium colors to choose from. Our expert color consultants
+                        help you find the perfect shade for every room.
+                    </p>
+                </div>
+
+                <div class="about-feature">
+                    <div class="about-icon">💎</div>
+                    <h3>Premium Quality</h3>
+                    <p>
+                        Advanced formulations ensure superior coverage, durability,
+                        and a flawless finish that lasts for years.
+                    </p>
+                </div>
+
+                <div class="about-feature">
+                    <div class="about-icon">🔬</div>
+                    <h3>Cutting-Edge Technology</h3>
+                    <p>
+                        State-of-the-art manufacturing facilities and rigorous quality
+                        control ensure consistency in every can.
+                    </p>
+                </div>
+
+                <div class="about-feature">
+                    <div class="about-icon">🤝</div>
+                    <h3>Customer First</h3>
+                    <p>
+                        24/7 customer support, expert guidance, and after-sales service
+                        that sets industry standards.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">
+                    Have a question or ready to start your project?
+                    Contact us via WhatsApp or fill out our quick enquiry form.
+                </p>
+            </div>
+
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3>Quick Enquiry Form</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">I'm interested in</label>
+                            <select id="service" name="service">
+                                <option value="residential">Residential Painting</option>
+                                <option value="commercial">Commercial Painting</option>
+                                <option value="consultation">Color Consultation</option>
+                                <option value="bulk">Bulk Order</option>
+                                <option value="other">Other Enquiry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message"
+                                placeholder="Tell us about your project..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                            Send Enquiry
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp Business</h4>
+                            <p>+91 70108 80890</p>
+                            <p style="font-size: 0.9rem; opacity: 0.8;">Available 24/7 for instant support</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Customer Care</h4>
+                            <p>1800-XXX-XXXX (Toll Free)</p>
+                            <p style="font-size: 0.9rem; opacity: 0.8;">Mon-Sat: 9 AM - 7 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@honeybadgerpaints.in</p>
+                            <p style="font-size: 0.9rem; opacity: 0.8;">We'll respond within 24 hours</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Head Office</h4>
+                            <p>Great Erode, Tamil Nadu, India</p>
+                            <a href="#" style="color: var(--accent-gold); margin-top: 0.5rem; display: inline-block;">
+                                Find Stores Near You →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Company Info -->
+            <div class="footer-section">
+                <h3>HoneyBadger Paints</h3>
+                <p>
+                    India's premium eco-friendly paint company.
+                    Transforming spaces with vibrant colors and sustainable innovation.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#catalog">Paint Catalog</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <!-- Products -->
+            <div class="footer-section">
+                <h3>Products</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Interior Paints</a></li>
+                    <li><a href="#">Exterior Paints</a></li>
+                    <li><a href="#">Wood Finishes</a></li>
+                    <li><a href="#">Primers & Putty</a></li>
+                    <li><a href="#">Color Tools</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div class="footer-section">
+                <h3>Customer Support</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Store Locator</a></li>
+                    <li><a href="#">Color Consultation</a></li>
+                    <li><a href="#">Painting Guide</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Warranty</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 HoneyBadger Paints Pvt Ltd. All rights reserved. |
+                <a href="#" style="color: var(--accent-gold);">Privacy Policy</a> |
+                <a href="#" style="color: var(--accent-gold);">Terms & Conditions</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917010880890?text=Hi%20HoneyBadger%20Paints!%20I'm%20interested%20in%20learning%20more%20about%20your%20products."
+        class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
